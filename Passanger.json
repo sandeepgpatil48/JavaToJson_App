@@ -1,0 +1,11 @@
+{
+	"name": "sandeep",
+	"from": "surat",
+	"to": "Kalyan",
+	"gender": "Male",
+	"add": {
+		"city": "Surat",
+		"state": "Gujrat",
+		"country": "India"
+	}
+}
